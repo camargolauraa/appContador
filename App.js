@@ -6,6 +6,9 @@ export default function App() {
   const [limite, setLimite] = useState(10);
 
   function Contador(valor) {
+    if (valor < 0) {
+      valor = 0;
+    }
     setContador(valor);
   }
 
